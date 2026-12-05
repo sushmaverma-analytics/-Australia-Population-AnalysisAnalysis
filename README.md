@@ -62,6 +62,7 @@ Save: wrote the cleaned data to a lakehouse table and a CSV file.
 - Deaths per quarter stay within a fairly narrow band compared with births, as the boxplot shows, with a few unusual quarters visible as outliers.
 
 # Visualizations
+<img width="1023" height="566" alt="Screenshot 2026-12-05 042252" src="https://github.com/user-attachments/assets/2251f0f4-560f-4a6c-9856-6af3a32ed360" />
 
 ### 1. Births vs Deaths per Quarter (1981 to 2020)
 
