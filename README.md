@@ -63,6 +63,9 @@ Save: wrote the cleaned data to a lakehouse table and a CSV file.
 
 # Visualizations
 <img width="1062" height="546" alt="Screenshot 2026-12-06 045143" src="https://github.com/user-attachments/assets/4f0ff84e-3ab9-48a2-8563-dea7aa00dbad" />
+<img width="1075" height="610" alt="Screenshot 2026-12-06 045128" src="https://github.com/user-attachments/assets/d6bacc4b-a6cc-4625-93f2-d92eb00de45f" />
+<img width="822" height="660" alt="Screenshot 2026-12-06 045116" src="https://github.com/user-attachments/assets/ceeb559e-6851-4b1f-8883-fcd991515f71" />
+<img width="822" height="660" alt="Screenshot 2026-12-06 045116" src="https://github.com/user-attachments/assets/b310b481-392d-4389-96c9-aa98993f6662" />
 
 
 ### 1. Births vs Deaths per Quarter (1981 to 2020)
@@ -97,4 +100,4 @@ Save: wrote the cleaned data to a lakehouse table and a CSV file.
 
 Author
 
-Sushma Verma, Data Analyst | <LinkedIn link> | sushmaverma0011@gmail.com
+Sushma Verma, Data Analyst |[https://www.linkedin.com/in/sushmaverma17)| sushmaverma0011@gmail.com
